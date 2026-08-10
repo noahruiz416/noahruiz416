@@ -1,9 +1,10 @@
 ### Hello 👋
 
-I'm a Technical Product manager & AI/ML engineer passionate about building user-centric solutions.
+I’m a product manager & AI/ML engineer passionate about taking AI/ML solutions from ideation to production. 
 
-I currently work in financial services where I develop LLM/NLP applications. In addition I have experience in econometrics, statistical learning and bayesian statistics. On my free time I train muay thai, read/study, and enjoy the occasional glass of wine.
+I have end-to-end experience across engineering and product — from product ideation & tactical execution to developing & deploying production grade agent applications.
 
-Let's connect!
-- 📫 How to reach me: linkedin: www.linkedin.com/in/noahruiz416
+Outside of tech stuff I enjoy muay thai, coffee & reading.
+
+
 
