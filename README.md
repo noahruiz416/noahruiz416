@@ -1,4 +1,4 @@
-### Hello! :)
+### Hello! :smile:
 
 I'm Noah! Experienced with: LLM/AI Product, Applied AI Engineering, Technical Solution Design, Execution & Delivery.
 
